@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>Snake</h1>
+      <div class="scores">
+        <div class="score-box">
+          <span class="label">Score</span>
+          <span id="score" class="value">0</span>
+        </div>
+        <div class="score-box">
+          <span class="label">Best</span>
+          <span id="best" class="value">0</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="board-wrap">
+      <canvas id="board" width="480" height="480" aria-label="Snake game board"></canvas>
+
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">Ready?</h2>
+        <p id="overlay-text">Eat the food, avoid walls and your own tail.</p>
+
+        <fieldset class="options">
+          <legend>Speed</legend>
+          <label><input type="radio" name="speed" value="140" checked> Easy</label>
+          <label><input type="radio" name="speed" value="105"> Normal</label>
+          <label><input type="radio" name="speed" value="75"> Hard</label>
+        </fieldset>
+
+        <fieldset class="options">
+          <legend>Walls</legend>
+          <label><input type="radio" name="walls" value="solid" checked> Solid</label>
+          <label><input type="radio" name="walls" value="wrap"> Wrap around</label>
+        </fieldset>
+
+        <button id="start-btn" class="primary">Start game</button>
+        <p class="hint">Arrow keys or WASD to move. Space to pause. Swipe on touch screens.</p>
+      </div>
+    </section>
+
+    <section class="dpad" aria-label="On-screen controls">
+      <button data-dir="up" aria-label="Up">&#9650;</button>
+      <button data-dir="left" aria-label="Left">&#9664;</button>
+      <button data-dir="down" aria-label="Down">&#9660;</button>
+      <button data-dir="right" aria-label="Right">&#9654;</button>
+    </section>
+
+    <button id="pause-btn" class="secondary" hidden>Pause</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
